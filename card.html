@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Card</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="dist.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-950 text-white min-h-screen flex items-center justify-center p-4 gap-6  ">
+
+
+
+    <div class="form-container bg-gray-900 p-4 rounded-xl mb-6 flex flex-col gap-3 max-w-xl">
+    <input id="titleInput" type="text" placeholder="Video Title" class="p-2 rounded bg-gray-800 text-white border border-gray-700">
+    <input id="cNameInput" type="text" placeholder="Channel Name" class="p-2 rounded bg-gray-800 text-white border border-gray-700">
+    <input id="viewsInput" type="number" placeholder="Views (e.g. 108000)" class="p-2 rounded bg-gray-800 text-white border border-gray-700">
+    <input id="monthInput" type="number" placeholder="Months Old (e.g. 2)" class="p-2 rounded bg-gray-800 text-white border border-gray-700">
+    <input id="durationInput" type="text" placeholder="Duration (e.g. 12:45)" class="p-2 rounded bg-gray-800 text-white border border-gray-700">
+    <input id="thumbInput" type="text" placeholder="Thumbnail Image URL" class="p-2 rounded bg-gray-800 text-white border border-gray-700">
+
+    <button id="addBtn" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 rounded transition ">
+        Add Card
+    </button>
+</div>
+
+
+  
+           <div class="jscontainer"></div>
+      
+
+    <script src="script.js"></script>
+
+</body>
+</html>
